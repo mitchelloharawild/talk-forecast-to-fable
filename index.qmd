@@ -13,6 +13,14 @@ callout-appearance: simple
 bibliography: citations.bib
 editor_options: 
   chunk_output_type: console
+pagetitle: "From forecast to fable, design decisions for statistical software"
+date: 2023-07-13
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "NYR 2023"
+  event-place: "New York, USA"
+slides-hub:
+  slug: nyr2023
 ---
 
 ```{r}
