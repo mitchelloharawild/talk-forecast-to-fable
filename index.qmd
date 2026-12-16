@@ -21,6 +21,7 @@ citation:
   event-place: "New York, USA"
 slides-hub:
   slug: nyr2023
+  video: https://www.youtube.com/watch?v=IFTfHfmR1h8
 ---
 
 ```{r}
