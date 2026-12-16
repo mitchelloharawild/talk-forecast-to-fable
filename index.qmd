@@ -20,7 +20,8 @@ citation:
   event-title: "NYR 2023"
   event-place: "New York, USA"
 image: preview.jpg
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: nyr2023
   video: https://www.youtube.com/watch?v=IFTfHfmR1h8
 ---
